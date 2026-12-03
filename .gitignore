@@ -1,0 +1,13 @@
+# ambiente Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# dados gerados (recriados com: python run_pipeline.py)
+data/
+
+# VS Code / sistema
+.vscode/
+.DS_Store
+Thumbs.db
